@@ -1,0 +1,103 @@
+<html>
+ <head>
+    <title>
+        Advanced Tables & forms
+    </title>
+ </head>
+<body>
+    <h1>INTRODUCTION TO ADVANCED TABLES IN HTML</h1>
+
+<!-- First Table -->
+<table border="1" cellpadding="8" cellspacing="0">
+    <thead>
+        <tr>
+            <th colspan="2">STUDENT INFORMATION</th>
+        </tr>
+        <tr>
+
+            <th>Name</th>
+            <th>Age</th>
+        </tr>
+    </thead>
+    <tbody>
+<tr>
+    <td>
+John
+</td>
+
+<td>24</td>
+</tr>
+<tr>
+    <td>
+        Jane
+    </td>
+    <td>45</td>
+</tr>
+<tfoot>
+    <tr>
+        <td colspan="2">END OF OUR RECORDS</td>
+    </tr>
+</tfoot>
+
+    </tbody>
+
+</table>
+<hr>
+<!--SECOND TABLE GOES HERE  -->
+<!--THIS IS A COMMENT WHICH ITS CONTENTS ARE ARE NOT DISPLAYED ON THE BROWSER-->
+<h2>CONTACT INFORMATION TABLE</h2>
+<table border="1" cellpading="8" cellspacing ="0">
+<thead>
+    <tr>
+        <th rowspan="2">Name</th>
+        <th colspan="2">Contact Details</th>
+    </tr>
+    <tr>
+        <th>Phone</th>
+        <th>Email</th>
+    </tr>
+</thead>
+<tbody>
+<tr>
+    <td>James</td>
+    <td>07343546565</td>
+    <td>James@yopmail.com</td>
+</tr>
+
+</tbody>
+
+
+</table>
+<h1>INTRODUCTION TO DATA ENTRY USING FORM</h1>
+<form action="" method="post">
+    <label for="name">Name:</label><br>
+    <input type="text" name="name" id="name" required> <br> <br>
+     <label for="age">Age:</label><br>
+      <input type="number" name="age" id="age" required max="120"> <br> <br>
+      <label for="city">City:</label><br>
+
+      <select name="city" id="city">
+        <option value="">--SELECT CITY--</option>
+ <option value="Nairobi">Nairobi</option>
+<option value="Kisumu">Kisumu</option>
+      </select> <br> <br>
+
+<label for="gender">Gender:</label><br>
+
+  <input type="radio" name="gender" value="Male">Male
+<input type="radio" name="gender" value="Female">Female
+<br><br>
+<label for="skills">SKILLS:</label><br>
+
+<input type="checkbox" name="skill" value="HTML">HTML
+<input type="checkbox" name="skill" value="CSS">CSS
+<input type="checkbox" name="skill" value="JAVASCRIPT">JAVASCRIPT
+<br> <br>
+
+<input type="submit" value="SAVE DATA">
+<input type="reset" value="CLEAR DATA">
+</form>
+</body>
+
+
+</html>
